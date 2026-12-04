@@ -1,4 +1,7 @@
-# minesweeper-py
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+  <img alt="Minesweeper: Minesweeper in Python with Pygame." src=".github/readme/hero-light.svg">
+</picture>
 
 Minesweeper in Python with Pygame.
 
